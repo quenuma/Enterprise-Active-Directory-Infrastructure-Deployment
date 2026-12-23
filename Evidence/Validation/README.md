@@ -16,7 +16,7 @@ NMG's enterprise identity services.
 
 **Status:** Passed
 
-![Internet Connectivity Test](05a-Internet-Connectivity-Test.webp)
+
 
 ### DNS Resolution Test
 
@@ -28,7 +28,7 @@ NMG's enterprise identity services.
 
 **Status:** Passed
 
-![DNS Resolution Test](05b-DNS-Resolution-Test.webp)
+
 
 ### Final Network Connectivity Verification
 
@@ -40,7 +40,7 @@ Connectivity tests were executed to validate gateway communication, internet con
 | External IP connectivity | 0% packet loss | Passed |
 | External DNS resolution | Successful | Passed |
 
-![Network Connectivity Verification](08a-Final-Network-Connectivity-Verification.webp)
+
 
 ### Gateway ARP Verification
 
@@ -53,7 +53,7 @@ for gateway 192.168.100.1.
 
 **Status:** Passed
 
-![Gateway ARP Verification](08b-Gateway-ARP-Verification.webp)
+
 
 ### Validation Summary
 
