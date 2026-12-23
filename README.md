@@ -1,4 +1,4 @@
-<h1 align="center">NMG – Enterprise Active Directory Infrastructure Deployment</h1>
+<h1 align="center"> Enterprise Active Directory Infrastructure Deployment</h1>
 
 <h3 align="center">
 Identity &amp; Access Management | Enterprise Identity Infrastructure
